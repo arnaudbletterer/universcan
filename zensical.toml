@@ -6,9 +6,9 @@
 [project]
 site_name = "UniverScan"
 site_description = "The Simple, Universal Document Scanner for Everyone"
-site_author = "UniverScan Open Source Team"
+site_author = "Arnaud Bletterer"
 copyright = """
-Copyright &copy; 2026 UniverScan Contributors. Free and open source for everyone.
+Copyright &copy; 2026 Arnaud Bletterer. Free and open source for everyone.
 """
 
 # Repository configuration
